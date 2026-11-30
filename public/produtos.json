@@ -985,5 +985,69 @@
     "link": "https://www.amazon.es/dp/B0F7ZFWVTC?tag=portaldeofert-21",
     "loja": "Amazon",
     "destaque": false
+  },
+  {
+    "id": "B0DKLFHZDH",
+    "titulo": "Coluna inteligente Amazon Echo Dot Max com Alexa",
+    "categoria": "Tecnologia",
+    "link": "https://www.amazon.es/dp/B0DKLFHZDH?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0FNWCQ1CY",
+    "titulo": "Auscultadores Soundcore P31i com cancelamento de ruído",
+    "categoria": "Tecnologia",
+    "link": "https://www.amazon.es/dp/B0FNWCQ1CY?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0CW4HD359",
+    "titulo": "Fire TV Stick 4K Max Amazon com Alexa e Wi-Fi 6E",
+    "categoria": "Tecnologia",
+    "link": "https://www.amazon.es/dp/B0CW4HD359?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B07HX2KMXK",
+    "titulo": "Depilador de luz pulsada Philips Lumea 8000 BRI949/00",
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B07HX2KMXK?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0BYPFBY7L",
+    "titulo": "Relógio GPS Garmin Forerunner 265 branco/azul",
+    "categoria": "Desporto",
+    "link": "https://www.amazon.es/dp/B0BYPFBY7L?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0GMH56TRH",
+    "titulo": "Aspirador robô Roborock Qrevo Edge 2 com mop",
+    "categoria": "Casa e cozinha",
+    "link": "https://www.amazon.es/dp/B0GMH56TRH?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0CX4ZWDN9",
+    "titulo": "Mala de cabine Samsonite Intuo 55 cm expansível",
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0CX4ZWDN9?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
+  },
+  {
+    "id": "B0071T3MOO",
+    "titulo": "Berbequim percutor Bosch Professional GSB 12V-15 12V",
+    "categoria": "Ferramentas",
+    "link": "https://www.amazon.es/dp/B0071T3MOO?tag=portaldeofert-21",
+    "loja": "Amazon",
+    "destaque": false
   }
 ]
